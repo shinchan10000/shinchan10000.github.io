@@ -1,0 +1,1 @@
+# shinchan10000.github.io
